@@ -6,6 +6,17 @@ CISA KEV and EPSS, and shows how many of the customer's devices it hits.
 - Architecture and design decisions: [docs/architecture.md](docs/architecture.md)
 - The assignment: [docs/assignment.md](docs/assignment.md)
 
+## Tech stack
+
+- **API**: TypeScript, Node 24, Express 5, zod, `pg`
+- **AI**: LangChain + OpenAI (structured output)
+- **Database**: PostgreSQL 16
+- **UI**: React 18, MUI 5, TanStack Query 5, Vite
+- **Tests and checks**: Mocha + Supertest (API, real Postgres), Jest + Testing Library (UI), ESLint, Prettier
+- **Run**: Docker Compose
+
+Each service has its own short README: [api](api/README.md), [ui](ui/README.md).
+
 ## Run
 
 Needs Docker.
