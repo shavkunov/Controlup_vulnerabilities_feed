@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Exposure drill-down</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&amp;family=Outfit:wght@500;600;700&amp;display=swap">
+<style>
+body{margin:0;background:#F7FBFF}
+a{color:#1464C0}a:hover{color:#0D4C94}
+.h{font-family:Outfit,Figtree,sans-serif}
+th{font-size:11px;font-weight:700;text-transform:uppercase;color:#51607A;text-align:left;padding:8px 12px;border-bottom:1px solid #E1E8F3}
+td{padding:7px 12px;border-bottom:1px solid #E1E8F3}
+</style>
+</helmet>
+<div style="display: flex; min-height: 1300px; font-family: Figtree, Helvetica, Arial, sans-serif; color: #0C182E; background: #F7FBFF">
+  <nav aria-label="Product navigation" style="flex: 0 0 56px; background: #081E3D; display: flex; flex-direction: column; align-items: center; gap: 18px; padding-top: 16px">
+    <div aria-hidden="true" style="display: flex; align-items: flex-end; gap: 2px; height: 18px; margin-bottom: 6px">
+      <span style="width: 4px; height: 6px; background: #FFB800; border-radius: 1px"></span><span style="width: 4px; height: 10px; background: #FF7A1A; border-radius: 1px"></span><span style="width: 4px; height: 14px; background: #F0364A; border-radius: 1px"></span><span style="width: 4px; height: 18px; background: #E60060; border-radius: 1px"></span>
+    </div>
+    <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="#A9B7D0"><path d="M12 1 3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"/></svg>
+    <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="#A9B7D0"><path d="M20 18c1.1 0 1.99-.9 1.99-2L22 6c0-1.1-.9-2-2-2H4c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2H0v2h24v-2h-4zM4 6h16v10H4V6z"/></svg>
+    <div style="padding: 6px; border-radius: 6px; background: #E60060; display: flex">
+      <svg role="img" aria-label="Vulnerability News" width="20" height="20" viewBox="0 0 24 24" fill="#fff"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z"/></svg>
+    </div>
+  </nav>
+  <div style="flex-grow: 1; min-width: 0">
+    <header style="background: #081E3D; color: #fff; padding: 0 32px; display: flex; flex-wrap: wrap; align-items: center; gap: 32px; min-height: 60px">
+      <span class="h" style="font-size: 18px; font-weight: 600; white-space: nowrap">ControlUp for Compliance</span>
+      <span style="font-size: 14px; color: #A9B7D0">Overview</span>
+      <span style="font-size: 14px; color: #A9B7D0">Issues</span>
+      <span style="font-size: 14px; color: #A9B7D0">Devices</span>
+      <span style="font-size: 14px; color: #A9B7D0">Apps</span>
+      <span style="font-size: 14px; color: #A9B7D0">Templates</span>
+      <span style="font-size: 14px; font-weight: 600; padding: 20px 0 16px; border-bottom: 4px solid #E60060; border-image: linear-gradient(90deg, #E60060, #FFB800) 1">Vulnerability News</span>
+    </header>
+    <div style="background: radial-gradient(60% 120% at 88% 0%, #E6006059 0%, transparent 60%), linear-gradient(172deg, #081E3D 25%, #442B6F 100%); color: #fff; padding: 32px 32px 88px; display: flex; flex-direction: column; gap: 16px; align-items: flex-start">
+      <a href="Story.dc.html" style="color: #fff; text-decoration: none; font-size: 13px; font-weight: 600; border: 1px solid #ffffff80; border-radius: 16px; padding: 5px 12px 5px 8px; display: inline-flex; align-items: center; gap: 6px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="#fff"><path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/></svg>Back to the story</a>
+      <h1 class="h" style="margin: 0; font-size: 34px; font-weight: 600; line-height: 1.2; max-width: 900px">Chrome FileSystem authorization flaw lets attackers run code outside the sandbox</h1>
+    </div>
+    <main style="padding: 0 32px 48px; margin-top: -56px">
+      <section aria-label="Devices" style="background: #fff; border: 1px solid #E1E8F3; border-radius: 12px; padding: 20px; box-shadow: 0 10px 28px #081E3D1F; display: flex; flex-direction: column; gap: 10px">
+        <h2 class="h" style="margin: 0; font-size: 17px; font-weight: 600">Devices · <span style="font-family: monospace; font-size: 15px; font-weight: 500">CVE-2026-126872</span></h2>
+        <div role="tablist" aria-label="Device exposure" style="display: flex; gap: 4px; border-bottom: 1px solid #E1E8F3">
+          <sc-for list="{{ tabs }}" as="tab" hint-placeholder-count="3">
+            <button role="tab" aria-selected="{{ tab.selected }}" onClick="{{ tab.pick }}" style="{{ tab.style }}">{{ tab.label }}</button>
+          </sc-for>
+        </div>
+        <p style="margin: 0; font-size: 12px; color: #51607A">{{ hint }} Stale means no apps report for 7+ days.</p>
+        <table style="width: 100%; border-collapse: collapse; font-size: 14px">
+          <thead><tr><th>Device</th><th>OS</th><th>Applications and versions</th><th>Last apps report</th><th>Fix</th></tr></thead>
+          <tbody>
+            <sc-for list="{{ rows }}" as="row" hint-placeholder-count="20">
+              <tr>
+                <td style="font-weight: 700">{{ row.device }}</td>
+                <td>{{ row.os }}</td>
+                <td>{{ row.apps }}</td>
+                <td>{{ row.report }}<sc-if value="{{ row.stale }}" hint-placeholder-val="{{ false }}"><span style="margin-left: 8px; font-size: 12px; font-weight: 600; color: #8A4B00; border: 1px solid #ED9B2F; border-radius: 12px; padding: 1px 8px">Stale</span></sc-if></td>
+                <td><sc-if value="{{ row.fix }}" hint-placeholder-val="{{ true }}"><span style="font-size: 12px; font-weight: 600; color: #12753F; border: 1px solid #4CAF50; border-radius: 12px; padding: 1px 8px">Fix available</span></sc-if></td>
+              </tr>
+            </sc-for>
+          </tbody>
+        </table>
+        <nav aria-label="Pages" style="display: flex; justify-content: center; align-items: center; gap: 6px; font-size: 14px">
+          <span aria-hidden="true" style="color: #A9B7D0; padding: 0 6px">‹</span>
+          <sc-for list="{{ pages }}" as="page" hint-placeholder-count="5">
+            <button style="{{ page.style }}">{{ page.label }}</button>
+          </sc-for>
+          <span aria-hidden="true" style="padding: 0 6px">›</span>
+        </nav>
+        <p style="margin: 0; font-size: 12px; color: #51607A">Scan data as of 16 Nov 2026, 06:00 UTC.</p>
+      </section>
+    </main>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":1300}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { tab: 'exposed' };
+  }
+  renderVals() {
+    // Page 1 (20 rows) of each tab for CVE-2026-126872, as /api/stories/CVE-2026-126872/devices returned it on 5 Dec 2026.
+    const data = {"exposed":[
+["DEVICE-0004","Microsoft Windows 10 Enterprise LTSC","Google Chrome 157.0.8103.52","15 Nov 2026, 11:07 UTC",0],
+["DEVICE-0005","macOS","Google Chrome 157.0.8103.52","14 Nov 2026, 21:34 UTC",0],
+["DEVICE-0007","macOS","Google Chrome 157.0.8103.51","15 Nov 2026, 20:57 UTC",0],
+["DEVICE-0011","macOS","Google Chrome 157.0.8103.51","14 Nov 2026, 12:02 UTC",0],
+["DEVICE-0017","macOS","Google Chrome 157.0.8103.52","15 Nov 2026, 16:22 UTC",0],
+["DEVICE-0021","macOS","Google Chrome 157.0.8103.51","15 Nov 2026, 18:02 UTC",0],
+["DEVICE-0026","macOS","Google Chrome 157.0.8103.51","13 Nov 2026, 13:01 UTC",0],
+["DEVICE-0027","macOS","Google Chrome 155.0.8059.85","14 Nov 2026, 18:41 UTC",0],
+["DEVICE-0029","macOS","Google Chrome 157.0.8103.51","16 Nov 2026, 06:00 UTC",0],
+["DEVICE-0037","macOS","Google Chrome 157.0.8103.51","13 Nov 2026, 21:21 UTC",0],
+["DEVICE-0039","macOS","Google Chrome 157.0.8103.51","16 Nov 2026, 00:56 UTC",0],
+["DEVICE-0046","macOS","Google Chrome 148.0.7778.216","15 Nov 2026, 11:02 UTC",0],
+["DEVICE-0047","Microsoft Windows 11 Enterprise","Google Chrome 157.0.8103.51","15 Nov 2026, 11:09 UTC",0],
+["DEVICE-0048","macOS","Google Chrome 150.0.7871.49","15 Nov 2026, 12:30 UTC",0],
+["DEVICE-0049","macOS","Google Chrome 157.0.8103.51","15 Nov 2026, 17:14 UTC",0],
+["DEVICE-0052","macOS","Google Chrome 157.0.8103.52","13 Nov 2026, 18:00 UTC",0],
+["DEVICE-0056","macOS","Google Chrome 157.0.8103.51","16 Nov 2026, 01:52 UTC",0],
+["DEVICE-0058","macOS","Google Chrome 155.0.8059.85","15 Nov 2026, 12:13 UTC",0],
+["DEVICE-0061","macOS","Google Chrome 157.0.8103.51","15 Nov 2026, 19:31 UTC",0],
+["DEVICE-0067","macOS","Google Chrome 157.0.8103.52","15 Nov 2026, 22:11 UTC",0]],"fixed":[
+["DEVICE-0012","macOS","Google Chrome 157.0.8103.51","16 Nov 2026, 05:16 UTC",0],
+["DEVICE-0023","macOS","Google Chrome 157.0.8103.51","15 Nov 2026, 12:25 UTC",0],
+["DEVICE-0028","macOS","Google Chrome 157.0.8103.52","15 Nov 2026, 13:17 UTC",0],
+["DEVICE-0076","macOS","Google Chrome 157.0.8103.51","15 Nov 2026, 12:10 UTC",0],
+["DEVICE-0078","macOS","Google Chrome 157.0.8103.51","15 Nov 2026, 12:06 UTC",0],
+["DEVICE-0079","macOS","Google Chrome 157.0.8103.52","15 Nov 2026, 12:09 UTC",0],
+["DEVICE-0080","macOS","Google Chrome 157.0.8103.52","15 Nov 2026, 12:07 UTC",0],
+["DEVICE-0086","Microsoft Windows 11 Enterprise","Google Chrome 157.0.8103.51","15 Nov 2026, 11:06 UTC",0],
+["DEVICE-0092","macOS","Google Chrome 157.0.8103.52","15 Nov 2026, 13:06 UTC",0],
+["DEVICE-0103","macOS","Google Chrome 157.0.8103.51","15 Nov 2026, 14:01 UTC",0],
+["DEVICE-0122","macOS","Google Chrome 153.0.8010.53","15 Nov 2026, 22:14 UTC",0],
+["DEVICE-0131","macOS","Google Chrome 157.0.8103.51","15 Nov 2026, 12:27 UTC",0],
+["DEVICE-0133","macOS","Google Chrome 157.0.8103.52","15 Nov 2026, 12:39 UTC",0],
+["DEVICE-0139","macOS","Google Chrome 157.0.8103.51","15 Nov 2026, 12:04 UTC",0],
+["DEVICE-0140","macOS","Google Chrome 157.0.8103.51","15 Nov 2026, 12:29 UTC",0],
+["DEVICE-0144","macOS","Google Chrome 157.0.8103.51","15 Nov 2026, 13:01 UTC",0],
+["DEVICE-0159","macOS","Google Chrome 155.0.8059.85","15 Nov 2026, 21:24 UTC",0],
+["DEVICE-0173","macOS","Google Chrome 157.0.8103.50","15 Nov 2026, 12:08 UTC",0],
+["DEVICE-0181","macOS","Google Chrome 155.0.8059.85","16 Nov 2026, 03:05 UTC",0],
+["DEVICE-0198","macOS","Google Chrome 157.0.8103.51","15 Nov 2026, 12:09 UTC",0]],"unknown":[
+["DEVICE-0002","macOS","—","25 Sep 2026, 15:31 UTC",1],
+["DEVICE-0003","Microsoft Windows 11 Enterprise","—","Never",1],
+["DEVICE-0014","Microsoft Windows 11 Enterprise","—","6 Nov 2026, 13:05 UTC",1],
+["DEVICE-0016","Microsoft Windows 11 Pro","—","28 Oct 2026, 09:34 UTC",1],
+["DEVICE-0022","Microsoft Windows 11 Enterprise","—","14 Oct 2026, 08:33 UTC",1],
+["DEVICE-0025","Microsoft Windows 10 Enterprise LTSC","—","24 Sep 2026, 08:07 UTC",1],
+["DEVICE-0030","Microsoft Windows 11 Enterprise","—","Never",1],
+["DEVICE-0036","Microsoft Windows 11 Enterprise","—","12 Oct 2026, 12:06 UTC",1],
+["DEVICE-0038","macOS","—","1 Oct 2026, 11:01 UTC",1],
+["DEVICE-0040","Microsoft Windows 11 Enterprise","—","16 Sep 2026, 12:04 UTC",1],
+["DEVICE-0042","Microsoft Windows 11 Enterprise","—","15 Aug 2026, 23:05 UTC",1],
+["DEVICE-0045","Microsoft Windows 11 Pro","—","9 Oct 2026, 21:00 UTC",1],
+["DEVICE-0050","Microsoft Windows 11 Pro","—","8 Oct 2026, 11:18 UTC",1],
+["DEVICE-0051","macOS","—","15 Oct 2026, 10:50 UTC",1],
+["DEVICE-0055","macOS","—","29 Sep 2026, 10:30 UTC",1],
+["DEVICE-0062","Microsoft Windows 11 Enterprise","—","13 Oct 2026, 10:51 UTC",1],
+["DEVICE-0071","Microsoft Windows 11 Pro","—","30 Aug 2026, 07:33 UTC",1],
+["DEVICE-0073","Microsoft Windows 11 Enterprise","—","6 Nov 2026, 21:33 UTC",1],
+["DEVICE-0077","macOS","—","30 Sep 2026, 07:57 UTC",1],
+["DEVICE-0083","Microsoft Windows 11 Enterprise","—","20 Oct 2026, 14:59 UTC",1]]};
+    const groups = {
+      exposed: { label: 'Exposed (99)', pageCount: 5, hint: 'A vulnerable finding for this CVE (last known state, even if the device is stale).' },
+      fixed: { label: 'Remediated (43)', pageCount: 3, hint: 'Scanned recently and the scanner reports every finding for this CVE as remediated or resolved. The version shown can be below the fixed version NVD names.' },
+      unknown: { label: 'Unknown (95)', pageCount: 5, hint: 'Not scanned recently, so it is not known whether the device is exposed.' },
+    };
+    const key = this.state.tab;
+    const rows = data[key].map(([device, os, apps, report, stale]) => ({ device, os, apps, report, stale: stale === 1, fix: key === 'exposed' }));
+    const tabs = Object.keys(groups).map((name) => {
+      const isSelected = name === key;
+      return {
+        label: groups[name].label,
+        selected: isSelected ? 'true' : 'false',
+        pick: () => this.setState({ tab: name }),
+        style: 'font: inherit; font-size: 14px; padding: 12px 16px; border: 0; background: transparent; cursor: pointer; color: ' +
+          (isSelected ? '#E60060; font-weight: 600; border-bottom: 2px solid #E60060' : '#51607A; border-bottom: 2px solid transparent'),
+      };
+    });
+    const pages = Array.from({ length: groups[key].pageCount }, (_, index) => ({
+      label: String(index + 1),
+      style: 'font: inherit; min-width: 32px; height: 32px; border-radius: 16px; border: 0; color: #0C182E; background: ' + (index === 0 ? '#E9EEF6' : 'transparent'),
+    }));
+    return { tabs, rows, hint: groups[key].hint, pages };
+  }
+}
+</script>
+</body>
+</html>

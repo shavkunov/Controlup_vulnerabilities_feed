@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Single story</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&amp;family=Outfit:wght@500;600;700&amp;display=swap">
+<style>
+body{margin:0;background:#F7FBFF}
+a{color:#1464C0}a:hover{color:#0D4C94}
+.h{font-family:Outfit,Figtree,sans-serif}
+.paper{background:#fff;border:1px solid #E1E8F3;border-radius:12px;padding:20px}
+.fact{background:#F1F5FC;border-radius:6px;padding:6px 12px;min-width:120px}
+.fact dt{font-size:12px;color:#51607A}
+.fact dd{margin:0;font-size:14px;font-weight:600}
+.fact a{font-weight:400;font-size:12px}
+.tile{width:28px;height:28px;border-radius:6px;background:#EEEEEE;border:1px solid #E1E8F3;font-size:12px;display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;flex-shrink:0}
+.ok{font-size:12px;font-weight:600;color:#12753F;border:1px solid #4CAF50;border-radius:12px;padding:1px 8px}
+th{font-size:11px;font-weight:700;text-transform:uppercase;color:#51607A;text-align:left;padding:8px 12px;border-bottom:1px solid #E1E8F3}
+td{padding:8px 12px;border-bottom:1px solid #E1E8F3}
+</style>
+</helmet>
+<div style="display: flex; min-height: 1700px; font-family: Figtree, Helvetica, Arial, sans-serif; color: #0C182E; background: #F7FBFF">
+  <nav aria-label="Product navigation" style="flex: 0 0 56px; background: #081E3D; display: flex; flex-direction: column; align-items: center; gap: 18px; padding-top: 16px">
+    <div aria-hidden="true" style="display: flex; align-items: flex-end; gap: 2px; height: 18px; margin-bottom: 6px">
+      <span style="width: 4px; height: 6px; background: #FFB800; border-radius: 1px"></span><span style="width: 4px; height: 10px; background: #FF7A1A; border-radius: 1px"></span><span style="width: 4px; height: 14px; background: #F0364A; border-radius: 1px"></span><span style="width: 4px; height: 18px; background: #E60060; border-radius: 1px"></span>
+    </div>
+    <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="#A9B7D0"><path d="M12 1 3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"/></svg>
+    <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="#A9B7D0"><path d="M20 18c1.1 0 1.99-.9 1.99-2L22 6c0-1.1-.9-2-2-2H4c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2H0v2h24v-2h-4zM4 6h16v10H4V6z"/></svg>
+    <div style="padding: 6px; border-radius: 6px; background: #E60060; display: flex">
+      <svg role="img" aria-label="Vulnerability News" width="20" height="20" viewBox="0 0 24 24" fill="#fff"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z"/></svg>
+    </div>
+  </nav>
+  <div style="flex-grow: 1; min-width: 0">
+    <header style="background: #081E3D; color: #fff; padding: 0 32px; display: flex; flex-wrap: wrap; align-items: center; gap: 32px; min-height: 60px">
+      <span class="h" style="font-size: 18px; font-weight: 600; white-space: nowrap">ControlUp for Compliance</span>
+      <span style="font-size: 14px; color: #A9B7D0">Overview</span>
+      <span style="font-size: 14px; color: #A9B7D0">Issues</span>
+      <span style="font-size: 14px; color: #A9B7D0">Devices</span>
+      <span style="font-size: 14px; color: #A9B7D0">Apps</span>
+      <span style="font-size: 14px; color: #A9B7D0">Templates</span>
+      <span style="font-size: 14px; font-weight: 600; padding: 20px 0 16px; border-bottom: 4px solid #E60060; border-image: linear-gradient(90deg, #E60060, #FFB800) 1">Vulnerability News</span>
+    </header>
+    <div style="background: radial-gradient(60% 120% at 88% 0%, #E6006059 0%, transparent 60%), linear-gradient(172deg, #081E3D 25%, #442B6F 100%); color: #fff; padding: 32px 32px 88px; display: flex; flex-direction: column; gap: 16px; align-items: flex-start">
+      <a href="Main.dc.html" style="color: #fff; text-decoration: none; font-size: 13px; font-weight: 600; border: 1px solid #ffffff80; border-radius: 16px; padding: 5px 12px 5px 8px; display: inline-flex; align-items: center; gap: 6px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="#fff"><path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/></svg>Vulnerability News</a>
+      <h1 class="h" style="margin: 0; font-size: 34px; font-weight: 600; line-height: 1.2; max-width: 900px">Chrome FileSystem authorization flaw lets attackers run code outside the sandbox</h1>
+    </div>
+    <main style="padding: 0 32px 48px; margin-top: -56px; display: flex; flex-direction: column; gap: 24px">
+      <article class="paper" style="display: flex; flex-direction: column; gap: 12px; box-shadow: 0 10px 28px #081E3D1F">
+        <div style="display: flex; align-items: center; gap: 16px">
+          <svg aria-hidden="true" width="60" height="60" viewBox="0 0 60 60"><circle cx="30" cy="30" r="24" fill="none" stroke="#B3121D26" stroke-width="7"/><circle cx="30" cy="30" r="24" fill="none" stroke="#B3121D" stroke-width="7" stroke-linecap="round" stroke-dasharray="144.8 150.8" transform="rotate(-90 30 30)"/><text x="30" y="30" text-anchor="middle" dominant-baseline="central" font-family="Outfit, sans-serif" font-size="16" font-weight="700" fill="#0C182E">9.6</text></svg>
+          <span class="tile" aria-hidden="true">Bl</span>
+          <span style="font-size: 14px; color: #51607A"><a href="https://bsky.app/profile/stackflag.bsky.social/post/3n24xkxdcnu2k" style="font-weight: 600">Bluesky</a> · <strong style="color: #0C182E">23 days ago</strong> · First reported by Bluesky</span>
+        </div>
+        <p style="margin: 0; font-size: 16px; line-height: 1.55; color: #51607A"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-126872" style="font-family: monospace">CVE-2026-126872</a> · Google Chrome — Chrome versions before 157.0.8103.78 have an authorization flaw in FileSystem that could let a remote attacker use social engineering and a crafted HTML page to run code outside the sandbox. It is not confirmed as exploited.</p>
+        <span style="font-size: 12px; color: #51607A">Headline and summary written by AI from the NVD and CISA text. Following since 1 Dec 2026, 20:50 UTC · reported by 1 source (2 publications).</span>
+        <div style="display: flex; align-items: center; gap: 8px; font-size: 14px; color: #51607A"><span style="background: #B3121D; color: #fff; font-weight: 600; font-size: 13px; border-radius: 14px; padding: 3px 10px; display: inline-flex; gap: 4px; align-items: center"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="#fff"><path d="M1 21h22L12 2 1 21zm12-3h-2v-2h2v2zm0-4h-2v-4h2v4z"/></svg>Critical</span>severity 9.0 or higher out of 10</div>
+        <dl style="display: flex; flex-wrap: wrap; gap: 8px; margin: 0">
+          <div class="fact"><dt>Severity, 0–10 (CVSS 3.1)</dt><dd>9.6 <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-126872">NVD</a></dd></div>
+          <div class="fact"><dt>Chance of attacks in 30 days (EPSS)</dt><dd>0.4% · top 59% <a href="https://api.first.org/data/v1/epss?cve=CVE-2026-126872">FIRST EPSS</a></dd></div>
+          <div class="fact"><dt>Exploited in the wild</dt><dd>Not confirmed by CISA or NVD <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-126872">NVD</a></dd></div>
+          <div class="fact"><dt>Fixed version</dt><dd>157.0.8103.78 <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-126872">NVD</a></dd></div>
+        </dl>
+      </article>
+      <div style="display: grid; grid-template-columns: 5fr 7fr; gap: 24px; align-items: start">
+        <section aria-label="Your exposure" style="background: linear-gradient(180deg, #FFF1F1, #FFF8F3); border: 1px solid #E8467C; border-radius: 12px; padding: 16px; display: flex; flex-direction: column; gap: 10px">
+          <h2 class="h" style="margin: 0; font-size: 17px; font-weight: 600">Your exposure</h2>
+          <div style="display: flex; gap: 20px">
+            <div><a href="Devices.dc.html" class="h" style="font-size: 26px; font-weight: 700; color: #D3123F; text-decoration: none">99</a><div style="font-size: 12px; color: #51607A">Exposed devices</div></div>
+            <div><div class="h" style="font-size: 26px; font-weight: 700">1</div><div style="font-size: 12px; color: #51607A">Applications</div></div>
+            <div><a href="Devices.dc.html" class="h" style="font-size: 26px; font-weight: 700; color: #C2410C; text-decoration: none">95</a><div style="font-size: 12px; color: #51607A">Unknown</div></div>
+            <div><a href="Devices.dc.html" class="h" style="font-size: 26px; font-weight: 700; color: #12753F; text-decoration: none">43</a><div style="font-size: 12px; color: #51607A">Remediated</div></div>
+          </div>
+          <div aria-hidden="true" style="display: flex; gap: 2px; height: 10px; border-radius: 5px; overflow: hidden"><span style="flex-grow: 99; background: #D3123F"></span><span style="flex-grow: 43; background: #12A574"></span><span style="flex-grow: 95; background: #FFB800"></span><span style="flex-grow: 163; background: #D5DEEC"></span></div>
+          <p style="margin: 0; font-size: 14px; color: #51607A">Of 400 devices: 99 have the flaw, 43 are fixed according to the scanner, 163 show no sign of it, 95 unknown (not scanned recently).</p>
+          <p style="margin: 0; font-size: 14px; font-weight: 600; background: #fff; border-radius: 8px; padding: 10px 12px; box-shadow: inset 3px 0 0 #E60060"><span style="color: #E60060">First:</span> Update Google Chrome on 99 devices to 157.0.8103.78 or later</p>
+          <a href="Devices.dc.html" style="align-self: flex-start; font-size: 14px; font-weight: 600; padding: 8px 16px; border-radius: 50px; background: #E60060; color: #fff; text-decoration: none">See exposed devices</a>
+        </section>
+        <section aria-label="Applications and versions" class="paper">
+          <h2 class="h" style="margin: 0 0 4px; font-size: 17px; font-weight: 600">Applications and versions</h2>
+          <p style="margin: 0 0 12px; font-size: 14px; color: #51607A">Each row is one installed version: how many devices on it have the flaw, and how many the scanner counts as fixed. The scanner can count a device as fixed on a version older than the fixed version above.</p>
+          <table style="width: 100%; border-collapse: collapse; font-size: 14px">
+            <thead><tr><th>Application / version</th><th>Exposed devices</th><th>Remediated (per scanner)</th></tr></thead>
+            <tbody>
+              <tr style="background: #F1F5FC; font-weight: 700"><td>Google Chrome</td><td style="color: #D3123F">99</td><td>43</td></tr>
+              <sc-for list="{{ versions }}" as="v" hint-placeholder-count="12">
+                <tr><td style="padding-left: 28px; font-family: monospace">{{ v.version }}</td><td>{{ v.exposed }}</td><td>{{ v.fixed }}</td></tr>
+              </sc-for>
+            </tbody>
+          </table>
+        </section>
+      </div>
+      <a href="Devices.dc.html" class="paper" style="display: flex; justify-content: space-between; align-items: center; text-decoration: none; color: #0C182E">
+        <span class="h" style="font-size: 17px; font-weight: 600">Devices</span>
+        <span style="font-size: 14px; color: #E60060; font-weight: 600">Exposed (99) · Remediated (43) · Unknown (95) →</span>
+      </a>
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: start">
+        <section aria-label="What changed" class="paper">
+          <h2 class="h" style="margin: 0 0 10px; font-size: 17px; font-weight: 600">What changed</h2>
+          <ol style="margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 12px; font-size: 14px">
+            <li><a href="https://bsky.app/profile/stackflag.bsky.social/post/3n24xkxdcnu2k" style="color: #0C182E">First reported by Bluesky</a><div style="font-size: 12px; color: #51607A">12 Nov 2026, 17:10 UTC · bsky.app · 23 days ago</div></li>
+            <li><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-126872" style="color: #0C182E">Published to NVD</a><div style="font-size: 12px; color: #51607A">11 Nov 2026, 23:17 UTC · NVD · 23 days ago</div></li>
+          </ol>
+        </section>
+        <div style="display: flex; flex-direction: column; gap: 24px">
+          <section aria-label="Claims checked at the primary sources" class="paper">
+            <h2 class="h" style="margin: 0 0 10px; font-size: 17px; font-weight: 600">Claims checked at the primary sources</h2>
+            <ul style="margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 12px; font-size: 14px">
+              <li><strong>Severity: critical</strong> <span class="ok">Verified</span><div style="font-size: 12px; color: #51607A; margin-top: 4px"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-126872">NVD</a>: CVSS 3.1 base score 9.6 · also claimed by posts · checked 4 Dec 2026, 18:26 UTC</div></li>
+              <li><strong>Fix available</strong> <span class="ok">Verified</span><div style="font-size: 12px; color: #51607A; margin-top: 4px"><a href="https://chromereleases.googleblog.com/2026/11/stable-channel-update-for-desktop_01744469280.html">chromereleases.googleblog.com</a>: Fixed in 157.0.8103.78 · checked 4 Dec 2026, 18:26 UTC</div></li>
+            </ul>
+          </section>
+          <section aria-label="Reported by" class="paper">
+            <h2 class="h" style="margin: 0 0 10px; font-size: 17px; font-weight: 600">Reported by 1 source (2 publications)</h2>
+            <div style="display: flex; flex-direction: column; gap: 14px; font-size: 14px">
+              <div style="display: flex; gap: 10px"><span class="tile" aria-hidden="true">Bl</span><div><a href="https://bsky.app/profile/eventmonitor.bsky.social/post/3n27vvzvyl2le">Developing: Critical Google Chrome Vulnerability (CVE-2026-126872)</a><div style="font-size: 12px; color: #51607A">Bluesky · 23 days ago</div></div></div>
+              <div style="display: flex; gap: 10px"><span class="tile" aria-hidden="true">Bl</span><div><a href="https://bsky.app/profile/stackflag.bsky.social/post/3n24xkxdcnu2k">CVE-2026-126872 - chrome Versions of Google Chrome before 157.0.8103.78 can be tricked by a crafted web page into running code…</a><div style="font-size: 12px; color: #51607A">Bluesky · 23 days ago</div></div></div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </main>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":1700}}'>
+class Component extends DCLogic {
+  renderVals() {
+    // CVE-2026-126872 as /api/stories/CVE-2026-126872 returned it on 5 Dec 2026.
+    const versions = [
+      ['157.0.8103.51', 57, 23], ['157.0.8103.52', 23, 15], ['155.0.8059.85', 12, 3],
+      ['141.0.7390.123', 1, 0], ['148.0.7778.216', 1, 0], ['150.0.7871.49', 1, 0],
+      ['155.0.8059.80', 1, 0], ['156.0.8078.80', 1, 0], ['157.0.8103.38', 1, 0],
+      ['157.0.8103.39', 1, 0], ['153.0.8010.53', 0, 1], ['157.0.8103.50', 0, 1],
+    ].map(([version, exposed, fixed]) => ({ version, exposed, fixed }));
+    return { versions };
+  }
+}
+</script>
+</body>
+</html>

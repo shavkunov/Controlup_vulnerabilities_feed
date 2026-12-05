@@ -1,0 +1,63 @@
+{
+  "v": 3,
+  "createdOnFiles": {
+    "v": 1,
+    "at": "2026-11-30T00:05:00Z"
+  },
+  "title": "Vulnerability News mock-up",
+  "launch": {
+    "view": "canvas"
+  },
+  "pages": [],
+  "boards": {
+    "Main.dc.html": {
+      "x": 0,
+      "y": 0,
+      "w": 1280,
+      "h": 1400,
+      "title": "1 · News feed",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "Story.dc.html": {
+      "x": 1360,
+      "y": 0,
+      "w": 1280,
+      "h": 1700,
+      "title": "2 · Single story",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "Devices.dc.html": {
+      "x": 2720,
+      "y": 0,
+      "w": 1280,
+      "h": 1300,
+      "title": "3 · Exposure drill-down",
+      "expand": "fill",
+      "is_interactive": true
+    }
+  },
+  "order": [
+    "Main.dc.html",
+    "Story.dc.html",
+    "Devices.dc.html"
+  ],
+  "notes": {
+    "flow": {
+      "x": 0,
+      "y": -300,
+      "text": "Vulnerability News: feed → story → exposure drill-down",
+      "kind": "title1",
+      "maxW": 4000
+    },
+    "sample": {
+      "x": 4080,
+      "y": 0,
+      "w": 320,
+      "text": "Mock-up for a home assignment, drawn after the running app: its look, and its numbers, texts and device names as the app showed them on 5 Dec 2026. Click a headline, then an exposure number, to walk the flow.",
+      "fill": "orange"
+    }
+  },
+  "designSystems": []
+}

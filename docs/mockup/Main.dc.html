@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Vulnerability News feed</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&amp;family=Outfit:wght@500;600;700&amp;display=swap">
+<style>
+body{margin:0;background:#F7FBFF}
+a{color:#1464C0}a:hover{color:#0D4C94}
+.h{font-family:Outfit,Figtree,sans-serif}
+.chip{font:inherit;font-size:13px;font-weight:600;padding:5px 12px;border-radius:16px;border:1px solid #C9D3E3;background:#fff;color:#0C182E;display:inline-flex;align-items:center;gap:6px}
+.tile{width:28px;height:28px;border-radius:6px;background:#EEEEEE;border:1px solid #E1E8F3;font-size:12px;display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box}
+.card{background:#FFF1F1;border:1px solid #E1E8F3;border-left-width:4px;border-radius:12px;padding:12px;box-shadow:0 6px 22px #081E3D12;display:grid;grid-template-columns:64px 1fr auto auto;column-gap:16px;row-gap:8px;align-items:center}
+.score{width:64px;height:52px;border-radius:8px;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.prod{font-weight:700;font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:#51607A}
+.pill{font-size:13px;font-weight:600;color:#fff;background:#B3121D;border-radius:16px;padding:4px 10px;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.badge{font-size:12px;font-weight:600;border:1px solid #C9D3E3;border-radius:14px;padding:2px 8px;background:#fff;display:inline-flex;align-items:center;gap:4px}
+</style>
+</helmet>
+<div style="display: flex; min-height: 1400px; font-family: Figtree, Helvetica, Arial, sans-serif; color: #0C182E; background: #F7FBFF">
+  <nav aria-label="Product navigation" style="flex: 0 0 56px; background: #081E3D; display: flex; flex-direction: column; align-items: center; gap: 18px; padding-top: 16px">
+    <div aria-hidden="true" style="display: flex; align-items: flex-end; gap: 2px; height: 18px; margin-bottom: 6px">
+      <span style="width: 4px; height: 6px; background: #FFB800; border-radius: 1px"></span><span style="width: 4px; height: 10px; background: #FF7A1A; border-radius: 1px"></span><span style="width: 4px; height: 14px; background: #F0364A; border-radius: 1px"></span><span style="width: 4px; height: 18px; background: #E60060; border-radius: 1px"></span>
+    </div>
+    <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="#A9B7D0"><path d="M12 1 3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"/></svg>
+    <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="#A9B7D0"><path d="M20 18c1.1 0 1.99-.9 1.99-2L22 6c0-1.1-.9-2-2-2H4c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2H0v2h24v-2h-4zM4 6h16v10H4V6z"/></svg>
+    <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="#A9B7D0"><path d="M4 8h4V4H4v4zm6 12h4v-4h-4v4zm-6 0h4v-4H4v4zm0-6h4v-4H4v4zm6 0h4v-4h-4v4zm6-10v4h4V4h-4zm-6 4h4V4h-4v4zm6 6h4v-4h-4v4zm0 6h4v-4h-4v4z"/></svg>
+    <div style="padding: 6px; border-radius: 6px; background: #E60060; display: flex">
+      <svg role="img" aria-label="Vulnerability News" width="20" height="20" viewBox="0 0 24 24" fill="#fff"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z"/></svg>
+    </div>
+  </nav>
+  <div style="flex-grow: 1; min-width: 0">
+    <header style="background: #081E3D; color: #fff; padding: 0 32px; display: flex; flex-wrap: wrap; align-items: center; gap: 32px; min-height: 60px">
+      <span class="h" style="font-size: 18px; font-weight: 600; white-space: nowrap">ControlUp for Compliance</span>
+      <span style="font-size: 14px; color: #A9B7D0">Overview</span>
+      <span style="font-size: 14px; color: #A9B7D0">Issues</span>
+      <span style="font-size: 14px; color: #A9B7D0">Devices</span>
+      <span style="font-size: 14px; color: #A9B7D0">Apps</span>
+      <span style="font-size: 14px; color: #A9B7D0">Templates</span>
+      <span style="font-size: 14px; font-weight: 600; padding: 20px 0 16px; border-bottom: 4px solid #E60060; border-image: linear-gradient(90deg, #E60060, #FFB800) 1">Vulnerability News</span>
+    </header>
+    <div style="background: radial-gradient(60% 120% at 88% 0%, #E6006059 0%, transparent 60%), linear-gradient(172deg, #081E3D 25%, #442B6F 100%); color: #fff; padding: 40px 32px 88px">
+      <h1 class="h" style="margin: 0; font-size: 38px; font-weight: 600; line-height: 1.15">Vulnerability News</h1>
+    </div>
+    <main style="padding: 0 32px 48px; margin-top: -56px; display: flex; flex-direction: column; gap: 16px">
+      <section aria-label="This week" style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px">
+        <sc-for list="{{ week }}" as="card" hint-placeholder-count="4">
+          <button style="{{ card.style }}">
+            <span style="display: flex; justify-content: space-between; align-items: flex-start">
+              <span style="font-size: 15px; color: #51607A">{{ card.label }} this week</span>
+              <span style="{{ card.dot }}"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="#fff"><path d="{{ card.icon }}"/></svg></span>
+            </span>
+            <span class="h" style="{{ card.numberStyle }}">{{ card.total }}</span>
+            <span style="display: block; font-size: 15px; color: #51607A">0 hit your environment</span>
+          </button>
+        </sc-for>
+      </section>
+      <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 12px; margin-top: 8px">
+        <div style="display: flex; flex-direction: column; gap: 12px">
+          <div role="group" aria-label="Filter news" style="display: flex; flex-wrap: wrap; gap: 8px">
+            <button aria-pressed="false" class="chip" style="color: #B3121D; border-color: #B3121D"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="#B3121D"><path d="M20 18c1.1 0 1.99-.9 1.99-2L22 6c0-1.1-.9-2-2-2H4c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2H0v2h24v-2h-4zM4 6h16v10H4V6z"/></svg>Affects you</button>
+            <button aria-pressed="false" class="chip">Exploited</button>
+            <button aria-pressed="false" class="chip">Critical</button>
+            <button aria-pressed="false" class="chip">Zero-days</button>
+            <button aria-pressed="false" class="chip">On CISA's list</button>
+            <button aria-pressed="false" class="chip">Ransomware</button>
+            <button aria-pressed="false" class="chip">Public exploit</button>
+          </div>
+          <div style="display: flex; gap: 12px; align-items: center">
+            <label style="display: flex; flex-direction: column; font-size: 12px; color: #51607A; gap: 2px">Search<input placeholder="CVE or product, Enter" style="font: inherit; font-size: 15px; width: 220px; padding: 8px 10px; border: 1px solid #C9D3E3; border-radius: 12px"></label>
+            <button class="chip" style="color: #E60060; border-color: #E60060; margin-top: 14px">More filters</button>
+          </div>
+        </div>
+        <div role="group" aria-label="Time window" style="display: flex; border: 1px solid #E1E8F3; border-radius: 20px; overflow: hidden; font-size: 14px; background: #fff">
+          <button style="font: inherit; padding: 8px 16px; border: 0; background: transparent; color: #51607A">24 hours</button>
+          <button style="font: inherit; padding: 8px 16px; border: 0; border-left: 1px solid #E1E8F3; background: transparent; color: #51607A">7 days</button>
+          <button aria-pressed="true" style="font: inherit; padding: 8px 16px; border: 0; border-left: 1px solid #E1E8F3; background: #FDE6EF; color: #E60060; font-weight: 600">30 days</button>
+        </div>
+      </div>
+      <div style="display: flex; justify-content: space-between; align-items: center; font-size: 13px; color: #51607A">
+        <span>217 cards</span>
+        <div role="group" aria-label="Order" style="display: flex; border: 1px solid #E1E8F3; border-radius: 8px; overflow: hidden; background: #fff">
+          <button aria-pressed="true" style="font: inherit; padding: 6px 12px; border: 0; background: #E9EEF6; color: #0C182E; font-weight: 600">Affects you first</button>
+          <button style="font: inherit; padding: 6px 12px; border: 0; background: transparent; color: #51607A">Newest first</button>
+        </div>
+      </div>
+      <ol aria-label="News" style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px">
+        <li>
+          <article class="card" style="border-left-color: #B3121D">
+            <div class="score" style="background: #B3121D"><span class="h" style="font-size: 20px; font-weight: 700">9.6</span><span style="font-size: 11px">Critical</span></div>
+            <div style="display: flex; flex-direction: column; gap: 4px; min-width: 0">
+              <div style="display: flex; align-items: center; gap: 8px; font-size: 14px; color: #51607A"><span class="tile" aria-hidden="true">Bl</span><span><a href="https://bsky.app/profile/stackflag.bsky.social/post/3n24xkxdcnu2k" style="font-weight: 600">Bluesky</a> · <strong style="color: #0C182E">23 days ago</strong></span></div>
+              <span class="prod">Google Chrome</span>
+              <h2 class="h" style="margin: 0; font-size: 16px; font-weight: 600"><a href="Story.dc.html" style="color: #0C182E; text-decoration: none">7 Google Chrome vulnerabilities, all fixed in 157.0.8103.78</a></h2>
+              <span style="font-size: 14px; color: #51607A">Grouped by product and fix release</span>
+            </div>
+            <a href="Devices.dc.html" class="pill" style="text-decoration: none"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="#fff"><path d="M20 18c1.1 0 1.99-.9 1.99-2L22 6c0-1.1-.9-2-2-2H4c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2H0v2h24v-2h-4zM4 6h16v10H4V6z"/></svg>Affects you: Google Chrome on 99 devices</a>
+            <button aria-label="Collapse" aria-expanded="true" style="border: 0; background: transparent; padding: 4px; display: flex"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="#51607A" style="transform: rotate(180deg)"><path d="M16.59 8.59 12 13.17 7.41 8.59 6 10l6 6 6-6-1.41-1.41z"/></svg></button>
+            <div style="grid-column: 1 / -1; display: grid; grid-template-columns: 7fr 5fr; gap: 16px; padding-top: 8px">
+              <ul aria-label="Vulnerabilities in this group" style="margin: 0; padding: 0; list-style: none; font-size: 14px">
+                <sc-for list="{{ group }}" as="m" hint-placeholder-count="7">
+                  <li style="display: grid; grid-template-columns: 152px 40px 1fr; column-gap: 8px; align-items: baseline; padding: 6px 0; border-top: 1px solid #E1E8F3"><a href="{{ m.nvd }}" style="font-family: monospace">{{ m.cve }}</a><span style="color: #51607A">9.6</span><a href="Story.dc.html" style="color: #0C182E">{{ m.headline }}</a></li>
+                </sc-for>
+              </ul>
+              <section aria-label="Your exposure" style="align-self: start; background: linear-gradient(180deg, #FFF1F1, #FFF8F3); border: 1px solid #E8467C; border-radius: 12px; padding: 16px; display: flex; flex-direction: column; gap: 10px">
+                <h3 class="h" style="margin: 0; font-size: 17px; font-weight: 600">Your exposure</h3>
+                <div style="display: flex; gap: 20px">
+                  <div><a href="Devices.dc.html" class="h" style="font-size: 26px; font-weight: 700; color: #D3123F; text-decoration: none">99</a><div style="font-size: 12px; color: #51607A">Exposed devices</div></div>
+                  <div><div class="h" style="font-size: 26px; font-weight: 700">1</div><div style="font-size: 12px; color: #51607A">Applications</div></div>
+                  <div><a href="Devices.dc.html" class="h" style="font-size: 26px; font-weight: 700; color: #C2410C; text-decoration: none">95</a><div style="font-size: 12px; color: #51607A">Unknown</div></div>
+                  <div><a href="Devices.dc.html" class="h" style="font-size: 26px; font-weight: 700; color: #12753F; text-decoration: none">43</a><div style="font-size: 12px; color: #51607A">Remediated</div></div>
+                </div>
+                <div aria-hidden="true" style="display: flex; gap: 2px; height: 10px; border-radius: 5px; overflow: hidden"><span style="flex-grow: 99; background: #D3123F"></span><span style="flex-grow: 43; background: #12A574"></span><span style="flex-grow: 95; background: #FFB800"></span><span style="flex-grow: 163; background: #D5DEEC"></span></div>
+                <p style="margin: 0; font-size: 14px; color: #51607A">Of 400 devices: 99 have the flaw, 43 are fixed according to the scanner, 163 show no sign of it, 95 unknown (not scanned recently).</p>
+                <p style="margin: 0; font-size: 14px; font-weight: 600; background: #fff; border-radius: 8px; padding: 10px 12px; box-shadow: inset 3px 0 0 #E60060"><span style="color: #E60060">First:</span> Update Google Chrome on 99 devices to 157.0.8103.78 or later</p>
+              </section>
+            </div>
+          </article>
+        </li>
+        <sc-for list="{{ closed }}" as="s" hint-placeholder-count="5">
+          <li>
+            <article class="card" style="{{ s.edge }}">
+              <div class="score" style="{{ s.tile }}"><span class="h" style="font-size: 20px; font-weight: 700">{{ s.score }}</span><span style="font-size: 11px">{{ s.level }}</span></div>
+              <div style="display: flex; flex-direction: column; gap: 4px; min-width: 0">
+                <div style="display: flex; align-items: center; gap: 8px; font-size: 14px; color: #51607A"><span class="tile" aria-hidden="true">{{ s.initials }}</span><span><a href="#" style="font-weight: 600">{{ s.source }}</a> · <strong style="color: #0C182E">{{ s.ago }}</strong></span></div>
+                <span class="prod">{{ s.product }}</span>
+                <h2 class="h" style="margin: 0; font-size: 16px; font-weight: 600"><a href="#" style="color: #0C182E; text-decoration: none">{{ s.headline }}</a></h2>
+                <sc-if value="{{ s.hasBadges }}" hint-placeholder-val="{{ true }}">
+                  <div style="display: flex; gap: 6px; flex-wrap: wrap"><sc-for list="{{ s.badges }}" as="b" hint-placeholder-count="2"><span class="badge">{{ b }}</span></sc-for></div>
+                </sc-if>
+              </div>
+              <span class="pill"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="#fff"><path d="M20 18c1.1 0 1.99-.9 1.99-2L22 6c0-1.1-.9-2-2-2H4c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2H0v2h24v-2h-4zM4 6h16v10H4V6z"/></svg>{{ s.pill }}</span>
+              <button aria-label="Expand" aria-expanded="false" style="border: 0; background: transparent; padding: 4px; display: flex"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="#51607A"><path d="M16.59 8.59 12 13.17 7.41 8.59 6 10l6 6 6-6-1.41-1.41z"/></svg></button>
+            </article>
+          </li>
+        </sc-for>
+      </ol>
+    </main>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":1400}}'>
+class Component extends DCLogic {
+  renderVals() {
+    // Taken from the running app on 5 Dec 2026: week summary, and the first cards of the 30-day feed, affected first.
+    const icons = {
+      flame: 'M13.5.67s.74 2.65.74 4.8c0 2.06-1.35 3.73-3.41 3.73-2.07 0-3.63-1.67-3.63-3.73l.03-.36C5.21 7.51 4 10.62 4 14c0 4.42 3.58 8 8 8s8-3.58 8-8C20 8.61 17.41 3.8 13.5.67zM11.71 19c-1.78 0-3.22-1.4-3.22-3.14 0-1.62 1.05-2.76 2.81-3.12 1.77-.36 3.6-1.21 4.62-2.58.39 1.29.59 2.65.59 4.04 0 2.65-2.15 4.8-4.8 4.8z',
+      warning: 'M1 21h22L12 2 1 21zm12-3h-2v-2h2v2zm0-4h-2v-4h2v4z',
+      bolt: 'M11 21h-1l1-7H7.5c-.58 0-.57-.32-.38-.66.19-.34.05-.08.07-.12C8.48 10.94 10.42 7.54 13 3h1l-1 7h3.5c.49 0 .56.33.47.51l-.07.15C12.96 17.55 11 21 11 21z',
+      news: 'M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z',
+    };
+    const week = [
+      { label: 'Exploited', total: 8, color: '#E60060', icon: icons.flame },
+      { label: 'Critical', total: 151, color: '#F2640C', icon: icons.warning },
+      { label: 'Zero-days', total: 4, color: '#7C4DDB', icon: icons.bolt },
+      { label: 'All news', total: 176, color: '#0E7FD6', icon: icons.news },
+    ].map((card) => ({
+      ...card,
+      style: 'text-align: left; font: inherit; color: inherit; background: #fff; border: 1px solid #E1E8F3; border-top: 5px solid ' + card.color +
+        '; border-radius: 12px; padding: 20px; display: flex; flex-direction: column; gap: 6px; box-shadow: 0 10px 28px #081E3D1F; cursor: pointer',
+      dot: 'width: 32px; height: 32px; border-radius: 50%; display: flex; align-items: center; justify-content: center; background: ' + card.color,
+      numberStyle: 'font-size: 40px; font-weight: 600; line-height: 1.1; color: ' + card.color,
+    }));
+    const group = [
+      ['CVE-2026-126872', 'Chrome FileSystem authorization flaw lets attackers run code outside the sandbox'],
+      ['CVE-2026-126842', 'Chrome ANGLE memory bug lets attackers run code outside the sandbox'],
+      ['CVE-2026-126909', 'Chrome Passwords memory bug lets attackers run code outside the sandbox'],
+      ['CVE-2026-126859', 'Chrome FileSystem link-following flaw lets attackers run code outside the sandbox'],
+      ['CVE-2026-126912', 'Chrome Skia buffer overflow lets attackers run code outside the sandbox'],
+      ['CVE-2026-126846', 'Chrome Skia memory bug lets attackers run code outside the sandbox'],
+      ['CVE-2026-126885', 'Chrome ServiceWorker memory bug lets attackers run code outside the sandbox'],
+    ].map(([cve, headline]) => ({ cve, headline, nvd: 'https://nvd.nist.gov/vuln/detail/' + cve }));
+    const levels = {
+      Critical: { bg: '#B3121D', fg: '#fff' },
+      High: { bg: '#C2410C', fg: '#fff' },
+      Medium: { bg: '#FFD666', fg: '#4A3500' },
+    };
+    const closed = [
+      { score: '7.5', level: 'High', source: 'Hacker News', initials: 'Ha', ago: '24 days ago', product: 'Git', headline: 'Git merge buffer overflow lets attackers crash Git or corrupt memory', badges: ['Public exploit'], pill: 'Affects you: Git on 12 devices' },
+      { score: '9.0', level: 'Critical', source: 'Bluesky', initials: 'Bl', ago: '25 days ago', product: 'Microsoft .NET 10.0 installed on Linux', headline: 'ASP.NET Core flaw lets authorized attackers elevate privileges over a network', badges: [], pill: 'Affects you: Microsoft .NET Runtime 8.0 on 15 devices' },
+      { score: '9.6', level: 'Critical', source: 'Bluesky', initials: 'Bl', ago: '25 days ago', product: 'Microsoft Visual Studio Code', headline: 'Visual Studio Code code injection lets network attackers execute code', badges: [], pill: 'Affects you: Visual Studio Code on 26 devices' },
+      { score: '6.5', level: 'Medium', source: 'CISA KEV', initials: 'CI', ago: '25 days ago', product: 'Microsoft Office', headline: 'Outlook missing warning lets attackers spoof users over a network', badges: ['Zero-day', 'Exploited now', "On CISA's list"], pill: 'Affects you: Microsoft Office 365 on 13 devices' },
+      { score: '8.8', level: 'High', source: 'CISA KEV', initials: 'CI', ago: '25 days ago', product: 'Google Chromium', headline: 'Chromium XML memory bug lets attackers run code in the sandbox', badges: ['Zero-day', 'Exploited now', "On CISA's list"], pill: 'Affects you: Google Chrome on 26 devices' },
+    ].map((story) => ({
+      ...story,
+      hasBadges: story.badges.length > 0,
+      edge: 'border-left-color: ' + levels[story.level].bg,
+      tile: 'background: ' + levels[story.level].bg + '; color: ' + levels[story.level].fg,
+    }));
+    return { week, group, closed };
+  }
+}
+</script>
+</body>
+</html>

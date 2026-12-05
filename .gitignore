@@ -8,6 +8,7 @@ dist/
 !/docs/architecture.md
 !/docs/assignment.md
 !/docs/diagrams/
+!/docs/mockup/
 !/docs/evidence/
 /docs/evidence/*
 !/docs/evidence/performance.md

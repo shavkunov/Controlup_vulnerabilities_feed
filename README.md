@@ -5,6 +5,7 @@ CISA KEV and EPSS, and shows how many of the customer's devices it hits.
 
 - Architecture and design decisions: [docs/architecture.md](docs/architecture.md)
 - The assignment: [docs/assignment.md](docs/assignment.md)
+- Mock-up (Claude Design): [docs/mockup/](docs/mockup/), PNG screens ([feed](docs/mockup/1-feed.png), [story](docs/mockup/2-story.png), [devices](docs/mockup/3-devices.png)) and the `.dc.html` sources, which open in Claude Design
 
 ## Tech stack
 
