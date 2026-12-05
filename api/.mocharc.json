@@ -1,0 +1,6 @@
+{
+  "node-option": ["import=tsx"],
+  "require": ["test/env.ts", "test/hooks.ts"],
+  "spec": ["test/**/*.test.ts"],
+  "timeout": 10000
+}

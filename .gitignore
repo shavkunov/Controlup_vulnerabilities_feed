@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.env
+# anonymized dataset: never commit (DEVELOPER_GUIDELINE.md §1)
+*.sql.gz
+# docs: only the architecture (with what it links to) and the assignment are published; the rest stays local
+/docs/*
+!/docs/architecture.md
+!/docs/assignment.md
+!/docs/diagrams/
+!/docs/evidence/
+/docs/evidence/*
+!/docs/evidence/performance.md
+!/docs/evidence/sources.md
+!/docs/evidence/screens/
+/docs/evidence/screens/*
+!/docs/evidence/screens/5-*.png

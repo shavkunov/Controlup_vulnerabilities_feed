@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 778" width="1000" height="778" role="img" aria-label="Search, deduplication and ranking">
+<style>
+text{font-family:'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif}
+.t{fill:#0f172a;font-size:15px;font-weight:600}
+.s{fill:#334155;font-size:13px}
+.z{fill:#475569;font-size:13px;font-weight:600}
+.h{fill:#0f172a;font-size:17px;font-weight:700}
+</style>
+<defs><marker id="m-gray" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto-start-reverse"><polygon points="0 0,10 4,0 8" fill="#94a3b8"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="40" y="36" class="h">Collecting news</text><line x1="40" y1="46" x2="960" y2="46" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="240" y="70" width="520" height="54" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="2"/><text x="256" y="95" class="t">Search news sources</text>
+<text x="256" y="117" class="s">We search for keywords and the client's top devices.</text>
+<rect x="700" y="79" width="48" height="22" rx="11" fill="#ffffff" stroke="#059669" stroke-width="1.5"/><text x="724" y="95" text-anchor="middle" style="fill:#059669;font-size:12px;font-weight:700">code</text>
+<path d="M500 124V150" fill="none" stroke="#94a3b8" stroke-width="2" marker-end="url(#m-gray)"/>
+<rect x="240" y="154" width="520" height="54" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="2"/><text x="256" y="179" class="t">Find the CVE</text>
+<text x="256" y="201" class="s">Each CVE gets its own story in our news feed.</text>
+<rect x="715" y="163" width="33" height="22" rx="11" fill="#ffffff" stroke="#d97706" stroke-width="1.5"/><text x="731.5" y="179" text-anchor="middle" style="fill:#d97706;font-size:12px;font-weight:700">AI</text>
+<path d="M500 208V234" fill="none" stroke="#94a3b8" stroke-width="2" marker-end="url(#m-gray)"/>
+<polygon points="500,238 680,282 500,326 320,282" fill="#fff1f2" stroke="#e11d48" stroke-width="2"/><text x="500" y="287" class="t" text-anchor="middle">CVE already in the feed?</text>
+<path d="M320 282V342" fill="none" stroke="#94a3b8" stroke-width="2" marker-end="url(#m-gray)"/>
+<text x="282" y="274" class="z">Yes</text>
+<path d="M680 282V342" fill="none" stroke="#94a3b8" stroke-width="2" marker-end="url(#m-gray)"/>
+<text x="692" y="274" class="z">No</text>
+<rect x="160" y="346" width="320" height="54" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="2"/><text x="176" y="371" class="t">Add to its story</text>
+<text x="176" y="393" class="s">New posts join the story.</text>
+<rect x="420" y="355" width="48" height="22" rx="11" fill="#ffffff" stroke="#059669" stroke-width="1.5"/><text x="444" y="371" text-anchor="middle" style="fill:#059669;font-size:12px;font-weight:700">code</text>
+<rect x="520" y="346" width="320" height="54" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="2"/><text x="536" y="371" class="t">New story</text>
+<text x="536" y="393" class="s">A new story starts.</text>
+<rect x="780" y="355" width="48" height="22" rx="11" fill="#ffffff" stroke="#059669" stroke-width="1.5"/><text x="804" y="371" text-anchor="middle" style="fill:#059669;font-size:12px;font-weight:700">code</text>
+<path d="M320 400V422H500V444" fill="none" stroke="#94a3b8" stroke-width="2" marker-end="url(#m-gray)"/>
+<path d="M680 400V422H500" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<rect x="240" y="448" width="520" height="94" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="2"/><text x="256" y="473" class="t">Story goes to the top of the feed when</text>
+<text x="256" y="495" class="s">• A new exploit is published.</text>
+<text x="256" y="515" class="s">• CISA lists it as exploited.</text>
+<text x="256" y="535" class="s">• A fix is released or the CVSS score changes.</text>
+<rect x="700" y="457" width="48" height="22" rx="11" fill="#ffffff" stroke="#059669" stroke-width="1.5"/><text x="724" y="473" text-anchor="middle" style="fill:#059669;font-size:12px;font-weight:700">code</text>
+<path d="M500 542V568" fill="none" stroke="#94a3b8" stroke-width="2" marker-end="url(#m-gray)"/>
+<rect x="240" y="572" width="520" height="94" rx="8" fill="#ecfeff" stroke="#0891b2" stroke-width="2"/><text x="256" y="597" class="t">Feed order and grouping</text>
+<text x="256" y="619" class="s">• News related to the client's devices goes on top.</text>
+<text x="256" y="639" class="s">• The &quot;Newest first&quot; switch sorts by time only.</text>
+<text x="256" y="659" class="s">• CVEs fixed by the same update share one card.</text>
+<rect x="700" y="581" width="48" height="22" rx="11" fill="#ffffff" stroke="#0891b2" stroke-width="1.5"/><text x="724" y="597" text-anchor="middle" style="fill:#0891b2;font-size:12px;font-weight:700">code</text>
+<rect x="40" y="702" width="920" height="52" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+<rect x="64" y="718" width="20" height="20" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="2"/><text x="94" y="733" class="s">code</text>
+<rect x="164" y="718" width="20" height="20" rx="4" fill="#fffbeb" stroke="#d97706" stroke-width="2"/><text x="194" y="733" class="s">AI</text>
+<polygon points="274,716 286,728 274,740 262,728" fill="#fff1f2" stroke="#e11d48" stroke-width="2"/><text x="296" y="733" class="s">rule in code</text>
+<rect x="414" y="718" width="20" height="20" rx="4" fill="#ecfeff" stroke="#0891b2" stroke-width="2"/><text x="444" y="733" class="s">what the reader sees</text>
+</svg>

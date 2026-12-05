@@ -1,0 +1,63 @@
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: exposure
+      POSTGRES_USER: ${POSTGRES_USER:-app}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-app}
+    # Bound to this machine only: the dataset is customer data and the password has a default.
+    ports: ["127.0.0.1:5432:5432"]
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      # initdb loads *.sql.gz only on first start (empty volume)
+      - ./exposure-dataset.sql.gz:/docker-entrypoint-initdb.d/01-exposure.sql.gz:ro
+    healthcheck:
+      # TCP, not socket: during initdb the temp server listens on the socket only
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U $${POSTGRES_USER} -d exposure"]
+      interval: 3s
+      retries: 100
+
+  api:
+    image: node:24-alpine
+    working_dir: /api
+    command: sh -c "npm ci && exec npm run dev"
+    environment:
+      DATABASE_URL: postgresql://${POSTGRES_USER:-app}:${POSTGRES_PASSWORD:-app}@db:5432/exposure
+      PORT: 8000
+      CORS_ORIGIN: http://localhost:5173
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      NVD_API_KEY: ${NVD_API_KEY:-}
+      OPENAI_MODEL: ${OPENAI_MODEL:-gpt-6-luna}
+      # Bluesky and The Hacker News, by the owner's choice (docs/evidence/sources.md). All: cisa-kev,thehackernews,securityweek,hackernews,bluesky
+      NEWS_SOURCES: ${NEWS_SOURCES:-bluesky,thehackernews}
+      NEWS_REFRESH_MINUTES: ${NEWS_REFRESH_MINUTES:-30}
+      # bind mounts from Windows/macOS hosts do not deliver file events to the container
+      CHOKIDAR_USEPOLLING: "true"
+    # All interfaces: binding 127.0.0.1:8000 fails next to a Windows port proxy on the same port
+    # (netsh interface portproxy). The API has no authentication: keep it off untrusted networks.
+    ports: ["8000:8000"]
+    volumes: ["./api:/api", "/api/node_modules"]
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1:8000/health"]
+      interval: 3s
+      retries: 60
+    depends_on:
+      db: { condition: service_healthy }
+
+  ui:
+    image: node:24-alpine
+    working_dir: /ui
+    command: sh -c "npm ci && exec npm run dev"
+    environment:
+      API_URL: http://api:8000
+      CHOKIDAR_USEPOLLING: "true"
+    ports: ["127.0.0.1:5173:5173"]
+    volumes: ["./ui:/ui", "/ui/node_modules"]
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1:5173/"]
+      interval: 3s
+      retries: 100
+    depends_on: [api]
+
+volumes:
+  pgdata:

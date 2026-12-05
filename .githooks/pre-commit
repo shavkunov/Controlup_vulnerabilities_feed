@@ -1,0 +1,45 @@
+#!/bin/sh
+# Enable once per clone: git config core.hooksPath .githooks
+# Checks the staged change; never bypass it with --no-verify.
+set -eu
+cd "$(git rev-parse --show-toplevel)"
+staged=$(git diff --cached --name-only --diff-filter=ACMR)
+[ -z "$staged" ] && exit 0
+
+fail() { echo "pre-commit: $1" >&2; exit 1; }
+
+echo "$staged" | grep -E '(^|/)\.env$|\.sql\.gz$|\.dump$' && fail "dataset or .env must never be committed (guideline §1, §8)"
+
+for file in $staged; do
+  size=$(git cat-file -s ":$file")
+  [ "$size" -gt 512000 ] && fail "$file is over 500 KB"
+done
+
+# Text files stay under 500 lines (split them); numstat marks binary files with "-". Renamed files
+# are checked under their new name ($staged); paths with spaces are not supported, as above.
+long=""
+for file in $staged; do
+  case "$file" in *package-lock.json) continue ;; esac
+  git diff --cached --numstat -- "$file" | grep -q '^-' && continue
+  [ "$(git cat-file -p ":$file" | wc -l)" -gt 500 ] && long="$long $file"
+done
+[ -n "$long" ] && fail "over 500 lines:$long"
+
+git diff --cached --check || fail "whitespace errors or conflict markers"
+
+git diff --cached -U0 | grep -E '^\+' | grep -E 'sk-(ant|proj|svcacct)-[A-Za-z0-9_-]{8,}|BEGIN [A-Z ]*PRIVATE KEY|AKIA[0-9A-Z]{16}' \
+  && fail "staged change looks like it contains a secret"
+
+if echo "$staged" | grep -q '^api/'; then
+  npm --prefix api run --silent lint
+  npm --prefix api run --silent typecheck
+  docker compose ps --status running --services 2>/dev/null | grep -qx api \
+    || fail "API tests need the stack: docker compose up -d --wait"
+  docker compose exec -T api npm test --silent
+fi
+
+if echo "$staged" | grep -q '^ui/'; then
+  npm --prefix ui run --silent lint
+  npm --prefix ui run --silent typecheck
+  npm --prefix ui test --silent
+fi

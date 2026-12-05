@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 680" width="1000" height="680" role="img" aria-label="News lifecycle">
+<style>
+text{font-family:'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif}
+.t{fill:#0f172a;font-size:15px;font-weight:600}
+.s{fill:#334155;font-size:13px}
+.z{fill:#475569;font-size:13px;font-weight:600}
+</style>
+<defs><marker id="m-gray" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto-start-reverse"><polygon points="0 0,10 4,0 8" fill="#94a3b8"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="330" y="40" class="z" text-anchor="end">What comes out</text>
+<text x="455" y="40" class="z" text-anchor="middle">Step</text>
+<text x="600" y="40" class="z">If it does not pass</text>
+<rect x="345" y="70" width="220" height="44" rx="22" fill="#ecfdf5" stroke="#059669" stroke-width="2"/><text x="367" y="97" class="t">Collect</text><rect x="505" y="81" width="48" height="22" rx="11" fill="#ffffff" stroke="#059669" stroke-width="1.5"/><text x="529" y="97" text-anchor="middle" style="fill:#059669;font-size:12px;font-weight:700">code</text>
+<text x="330" y="97" class="s" text-anchor="end">posts from Bluesky and The Hacker News</text>
+<path d="M455 114V143" fill="none" stroke="#94a3b8" stroke-width="2" marker-end="url(#m-gray)"/>
+<rect x="345" y="146" width="220" height="44" rx="22" fill="#fffbeb" stroke="#d97706" stroke-width="2"/><text x="367" y="173" class="t">Classify</text><rect x="520" y="157" width="33" height="22" rx="11" fill="#ffffff" stroke="#d97706" stroke-width="1.5"/><text x="536.5" y="173" text-anchor="middle" style="fill:#d97706;font-size:12px;font-weight:700">AI</text>
+<text x="330" y="173" class="s" text-anchor="end">claims: product, exploited, zero-day</text>
+<path d="M565 168H596" fill="none" stroke="#94a3b8" stroke-width="2" marker-end="url(#m-gray)"/><rect x="600" y="152" width="370" height="32" rx="6" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/><text x="614" y="173" class="s">not about a vulnerability → dropped</text>
+<path d="M455 190V219" fill="none" stroke="#94a3b8" stroke-width="2" marker-end="url(#m-gray)"/>
+<rect x="345" y="222" width="220" height="44" rx="22" fill="#fffbeb" stroke="#d97706" stroke-width="2"/><text x="367" y="249" class="t">Resolve</text><rect x="520" y="233" width="33" height="22" rx="11" fill="#ffffff" stroke="#d97706" stroke-width="1.5"/><text x="536.5" y="249" text-anchor="middle" style="fill:#d97706;font-size:12px;font-weight:700">AI</text>
+<text x="330" y="249" class="s" text-anchor="end">exactly one CVE</text>
+<path d="M565 244H596" fill="none" stroke="#94a3b8" stroke-width="2" marker-end="url(#m-gray)"/><rect x="600" y="228" width="370" height="32" rx="6" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="6 4"/><text x="614" y="249" class="s">not sure → ↻ tried again in 6 h</text>
+<path d="M455 266V295" fill="none" stroke="#94a3b8" stroke-width="2" marker-end="url(#m-gray)"/>
+<rect x="345" y="298" width="220" height="44" rx="22" fill="#ecfdf5" stroke="#059669" stroke-width="2"/><text x="367" y="325" class="t">Verify</text><rect x="467.5" y="309" width="85.5" height="22" rx="11" fill="#ffffff" stroke="#059669" stroke-width="1.5"/><text x="510.25" y="325" text-anchor="middle" style="fill:#059669;font-size:12px;font-weight:700">code + AI</text>
+<text x="330" y="325" class="s" text-anchor="end">facts confirmed at official sources</text>
+<path d="M565 320H596" fill="none" stroke="#94a3b8" stroke-width="2" marker-end="url(#m-gray)"/><rect x="600" y="304" width="370" height="32" rx="6" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/><text x="614" y="325" class="s">not confirmed → not shown as a fact</text>
+<path d="M455 342V371" fill="none" stroke="#94a3b8" stroke-width="2" marker-end="url(#m-gray)"/>
+<rect x="345" y="374" width="220" height="44" rx="22" fill="#ecfdf5" stroke="#059669" stroke-width="2"/><text x="367" y="401" class="t">Decide</text><rect x="505" y="385" width="48" height="22" rx="11" fill="#ffffff" stroke="#059669" stroke-width="1.5"/><text x="529" y="401" text-anchor="middle" style="fill:#059669;font-size:12px;font-weight:700">code</text>
+<text x="330" y="401" class="s" text-anchor="end">passes the newsworthiness rule</text>
+<path d="M565 396H596" fill="none" stroke="#94a3b8" stroke-width="2" marker-end="url(#m-gray)"/><rect x="600" y="380" width="370" height="32" rx="6" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="6 4"/><text x="614" y="401" class="s">not yet → ↻ checked again later</text>
+<path d="M455 418V447" fill="none" stroke="#94a3b8" stroke-width="2" marker-end="url(#m-gray)"/>
+<rect x="345" y="450" width="220" height="44" rx="22" fill="#fffbeb" stroke="#d97706" stroke-width="2"/><text x="367" y="477" class="t">Write</text><rect x="520" y="461" width="33" height="22" rx="11" fill="#ffffff" stroke="#d97706" stroke-width="1.5"/><text x="536.5" y="477" text-anchor="middle" style="fill:#d97706;font-size:12px;font-weight:700">AI</text>
+<text x="330" y="477" class="s" text-anchor="end">headline and short summary</text>
+<path d="M565 472H596" fill="none" stroke="#94a3b8" stroke-width="2" marker-end="url(#m-gray)"/><rect x="600" y="456" width="370" height="32" rx="6" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="6 4"/><text x="614" y="477" class="s">check failed → NVD/CISA wording</text>
+<path d="M455 494V523" fill="none" stroke="#94a3b8" stroke-width="2" marker-end="url(#m-gray)"/>
+<rect x="345" y="526" width="220" height="44" rx="22" fill="#ecfdf5" stroke="#059669" stroke-width="2"/><text x="367" y="553" class="t">Publish</text><rect x="505" y="537" width="48" height="22" rx="11" fill="#ffffff" stroke="#059669" stroke-width="1.5"/><text x="529" y="553" text-anchor="middle" style="fill:#059669;font-size:12px;font-weight:700">code</text>
+<text x="330" y="553" class="s" text-anchor="end">one story per CVE + devices hit</text>
+<path d="M565 548H596" fill="none" stroke="#94a3b8" stroke-width="2" marker-end="url(#m-gray)"/><rect x="600" y="532" width="370" height="32" rx="6" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="6 4"/><text x="614" y="553" class="s">new post on the CVE → ↻ story updated</text>
+<rect x="40" y="622" width="920" height="56" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+<rect x="64" y="640" width="20" height="20" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="2"/><text x="94" y="655" class="s">AI</text>
+<rect x="144" y="640" width="20" height="20" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="2"/><text x="174" y="655" class="s">code</text>
+<rect x="244" y="640" width="28" height="20" rx="4" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/><text x="282" y="655" class="s">left out of the feed</text>
+<rect x="444" y="640" width="28" height="20" rx="4" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="6 4"/><text x="482" y="655" class="s">retried, updated or a safe fallback (↻ = runs again)</text>
+</svg>
